@@ -7,14 +7,14 @@ Test Teardown     Close Browser
 
 *** Test Cases ***
 
-TS-01 Login With Valid Credentials
+TC-01 Login With Valid Credentials
     Login To Swag Labs
     
     Wait For Elements State    [data-test="shopping-cart-link"]    visible    timeout=10s
     Get Url    contains    /inventory
     Get Element Count    [data-test="error"]    ==    0
 
-TS-02 Login With Invalid Credentials
+TC-02 Login With Invalid Credentials
     Open Swag Labs Login Page
     
     Log To Console    Testing: wrong username | right password
@@ -50,7 +50,7 @@ TS-02 Login With Invalid Credentials
     ${error_message}=    Get Text    [data-test="error"]
     Should Contain    ${error_message}    Epic sadface: Password is required
 
-TS-05 Logout Using Menu
+TC-05 Logout Using Menu
     Login To Swag Labs
 
     Click    [id="react-burger-menu-btn"]

@@ -4,7 +4,7 @@ import { Menu } from '../pages/menu.page'
 import { testData } from '../test-data/test-data';
 
 
-test('TS-03 Open The Menu', async ({ page }) => {
+test('TC-03 Open The Menu', async ({ page }) => {
     const loginPage = new LoginPage(page);
     const menu = new Menu(page);
 
@@ -19,7 +19,7 @@ test('TS-03 Open The Menu', async ({ page }) => {
     await expect(error).not.toBeVisible();
 });
 
-test('TS-04 Close The Menu', async ({ page }) => {
+test('TC-04 Close The Menu', async ({ page }) => {
     const loginPage = new LoginPage(page);
     const menu = new Menu(page);
 

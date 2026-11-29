@@ -115,18 +115,18 @@ The project covers 12 test scenarios divided into three main categories. Test de
 
 | ID | Category | Test Scenario | Description & Functionality Tested | Expected Outcome |
 | :--- | :--- | :--- | :--- | :--- |
-| **TS-01** | Authentication and Menu | Login with valid credentials | Test logging in with valid test accounts (e.g., `standard_user`). | User is successfully redirected to the inventory page (`/inventory.html`). |
-| **TS-02** | Authentication and Menu | Login with invalid credentials | Test logging in with an invalid username, incorrect password and empty fields. | Login is prevented and an appropriate error message is displayed. |
-| **TS-03** | Authentication and Menu | Open menu | Click the hamburger menu icon in the top-left corner. | The side navigation menu opens and displays the navigation links. |
-| **TS-04** | Authentication and Menu | Close menu | Click the close button (`X`) inside the open side menu. | The side navigation menu closes and is hidden from view. |
-| **TS-05** | Authentication and Menu | Logout via menu | Open the side menu and click the "Logout" link. | User is logged out and redirected back to the login page. |
-| **TS-06** | Product Search and Details | Sort products by price | Select *Price (low to high)* and *Price (high to low)* from the sorting dropdown. | Products are sorted on the page in the correct price order. |
-| **TS-07** | Product Search and Details | Sort products by name | Select *Name (A to Z)* and *Name (Z to A)* from the sorting dropdown. | Products are sorted on the page in the correct alphabetical order. |
-| **TS-08** | Product Search and Details | Open product details | Click on an individual product's name or image on the inventory page. | The product detail page opens, displaying the name, description, price, and "Add to cart" button. |
-| **TS-09** | Shopping Cart and Checkout | Add product to cart | Click the "Add to cart" button on the inventory page or product detail page. | The product is added to the cart and the shopping cart badge counter updates. |
-| **TS-10** | Shopping Cart and Checkout | Remove product from cart | Click the "Remove" button on the product page or inside the shopping cart view. | The product is removed from the cart and the cart badge counter updates accordingly. |
-| **TS-11** | Shopping Cart and Checkout | Checkout with valid information | Navigate from the cart to checkout, enter valid customer details (first name, last name, postal code), and complete the order. | The order succeeds and a confirmation message (*Thank you for your order!*) is displayed. |
-| **TS-12** | Shopping Cart and Checkout | Checkout with invalid information | Attempt to proceed through checkout while leaving required fields (first name, last name, or postal code) empty. | Checkout progression is blocked and an error message indicating the missing field is displayed. |
+| **TC-01** | Authentication and Menu | Login with valid credentials | Test logging in with valid test accounts (e.g., `standard_user`). | User is successfully redirected to the inventory page (`/inventory.html`). |
+| **TC-02** | Authentication and Menu | Login with invalid credentials | Test logging in with an invalid username, incorrect password and empty fields. | Login is prevented and an appropriate error message is displayed. |
+| **TC-03** | Authentication and Menu | Open menu | Click the hamburger menu icon in the top-left corner. | The side navigation menu opens and displays the navigation links. |
+| **TC-04** | Authentication and Menu | Close menu | Click the close button (`X`) inside the open side menu. | The side navigation menu closes and is hidden from view. |
+| **TC-05** | Authentication and Menu | Logout via menu | Open the side menu and click the "Logout" link. | User is logged out and redirected back to the login page. |
+| **TC-06** | Product Search and Details | Sort products by price | Select *Price (low to high)* and *Price (high to low)* from the sorting dropdown. | Products are sorted on the page in the correct price order. |
+| **TC-07** | Product Search and Details | Sort products by name | Select *Name (A to Z)* and *Name (Z to A)* from the sorting dropdown. | Products are sorted on the page in the correct alphabetical order. |
+| **TC-08** | Product Search and Details | Open product details | Click on an individual product's name or image on the inventory page. | The product detail page opens, displaying the name, description, price, and "Add to cart" button. |
+| **TC-09** | Shopping Cart and Checkout | Add product to cart | Click the "Add to cart" button on the inventory page or product detail page. | The product is added to the cart and the shopping cart badge counter updates. |
+| **TC-10** | Shopping Cart and Checkout | Remove product from cart | Click the "Remove" button on the product page or inside the shopping cart view. | The product is removed from the cart and the cart badge counter updates accordingly. |
+| **TC-11** | Shopping Cart and Checkout | Checkout with valid information | Navigate from the cart to checkout, enter valid customer details (first name, last name, postal code), and complete the order. | The order succeeds and a confirmation message (*Thank you for your order!*) is displayed. |
+| **TC-12** | Shopping Cart and Checkout | Checkout with invalid information | Attempt to proceed through checkout while leaving required fields (first name, last name, or postal code) empty. | Checkout progression is blocked and an error message indicating the missing field is displayed. |
 
 ## 🚫 Out-of-Scope Items
 

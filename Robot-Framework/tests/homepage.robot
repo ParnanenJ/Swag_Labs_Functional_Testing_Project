@@ -7,7 +7,7 @@ Test Teardown     Close Browser
 
 *** Test Cases ***
 
-TS-03 Open The Menu
+TC-03 Open The Menu
     Login To Swag Labs
 
     Get Attribute    .bm-menu-wrap    aria-hidden    ==    true
@@ -24,7 +24,7 @@ TS-03 Open The Menu
 
     Get Element Count    [data-test="error"]    ==    0
 
-TS-04 Close The Menu
+TC-04 Close The Menu
 
     Login To Swag Labs
 
