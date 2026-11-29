@@ -20,6 +20,15 @@ Open Inventory As Standard User
     Click    css=#login-button
     Wait For Elements State    ${SORT_MENU}    visible
 
+*** Test Cases ***
+TC07 - Verify Product Sorting
+    [Documentation]    Verify that products can be sorted by price.
+    Open Inventory As Standard User
+    Sort Inventory By    lohi
+    ${prices}=    Get Inventory Prices
+    ${sorted_prices}=    Evaluate    sorted($prices)
+    Should Be Equal    ${prices}    ${sorted_prices}
+
 Sort Inventory By
     [Arguments]    ${option}
     Select Options By    ${SORT_MENU}    value    ${option}
