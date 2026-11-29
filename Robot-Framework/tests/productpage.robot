@@ -11,15 +11,6 @@ ${PRODUCT_CARD}   css=.inventory_item
 ${PRODUCT_NAME}   css=.inventory_item_name
 ${PRODUCT_PRICE}  css=.inventory_item_price
 
-*** Keywords ***
-Open Inventory As Standard User
-    New Browser    chromium    headless=${HEADLESS}
-    New Page    ${BASE_URL}
-    Fill Text    css=#user-name    standard_user
-    Fill Text    css=#password    secret_sauce
-    Click    css=#login-button
-    Wait For Elements State    ${SORT_MENU}    visible
-
 *** Test Cases ***
 TC07 - Verify Product Sorting
     [Documentation]    Verify that products can be sorted by price.
@@ -28,6 +19,15 @@ TC07 - Verify Product Sorting
     ${prices}=    Get Inventory Prices
     ${sorted_prices}=    Evaluate    sorted($prices)
     Should Be Equal    ${prices}    ${sorted_prices}
+
+*** Keywords ***
+Open Inventory As Standard User
+    New Browser    chromium    headless=${HEADLESS}
+    New Page    ${BASE_URL}
+    Fill Text    css=#user-name    standard_user
+    Fill Text    css=#password    secret_sauce
+    Click    css=#login-button
+    Wait For Elements State    ${SORT_MENU}    visible
 
 Sort Inventory By
     [Arguments]    ${option}
